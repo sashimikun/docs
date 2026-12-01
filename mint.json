@@ -133,6 +133,36 @@
       ]
     }
   ],
+  "redirects": [
+    {
+      "source": "/api/overview",
+      "destination": "/endpoints/overview"
+    },
+    {
+      "source": "/api/authentication",
+      "destination": "/endpoints/authentication"
+    },
+    {
+      "source": "/api/wiki-endpoints",
+      "destination": "/endpoints/wiki-endpoints"
+    },
+    {
+      "source": "/api/chat-endpoints",
+      "destination": "/endpoints/chat-endpoints"
+    },
+    {
+      "source": "/api/model-endpoints",
+      "destination": "/endpoints/model-endpoints"
+    },
+    {
+      "source": "/api/websocket-api",
+      "destination": "/endpoints/websocket-api"
+    },
+    {
+      "source": "/troubleshooting",
+      "destination": "/reference/troubleshooting"
+    }
+  ],
   "footerSocials": {
     "github": "https://github.com/AsyncFuncAI/deepwiki-open",
     "twitter": "https://x.com/sashimikun_void",
